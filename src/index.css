@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Jost', sans-serif;
+  background-color: #080808;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0f0f0f;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #edc85c, #93690e);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4a017;
+}
+
+::selection {
+  background: #d4a017;
+  color: #080808;
+}
+
+@layer components {
+  .container-luxe {
+    @apply max-w-7xl mx-auto px-6 sm:px-8 lg:px-12;
+  }
+
+  .heading-xl {
+    @apply font-display font-semibold text-5xl sm:text-6xl md:text-7xl leading-[1.05] tracking-tight;
+  }
+
+  .heading-lg {
+    @apply font-display font-semibold text-4xl sm:text-5xl leading-tight tracking-tight;
+  }
+
+  .heading-md {
+    @apply font-display font-semibold text-3xl sm:text-4xl leading-tight;
+  }
+
+  .eyebrow {
+    @apply flex items-center gap-3 uppercase tracking-[0.35em] text-xs sm:text-sm text-gold-400 font-medium;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply w-8 h-[1px] bg-gold-400;
+  }
+
+  .body-luxe {
+    @apply font-body text-lg sm:text-xl text-charcoal-200 leading-relaxed;
+  }
+
+  .glass-panel {
+    @apply bg-white/[0.04] backdrop-blur-xl border border-white/10 rounded-2xl;
+  }
+
+  .gold-text {
+    @apply bg-gold-gradient bg-clip-text text-transparent;
+  }
+
+  .btn-gold {
+    @apply relative inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold-gradient text-charcoal-900 font-sans font-semibold text-sm uppercase tracking-[0.2em] rounded-full transition-all duration-500 hover:shadow-gold-lg hover:scale-[1.03] active:scale-[0.98];
+  }
+
+  .btn-outline {
+    @apply relative inline-flex items-center justify-center gap-2 px-8 py-4 border border-gold-400/60 text-gold-300 font-sans font-semibold text-sm uppercase tracking-[0.2em] rounded-full transition-all duration-500 hover:bg-gold-400/10 hover:border-gold-300 hover:scale-[1.03] active:scale-[0.98];
+  }
+
+  .input-luxe {
+    @apply w-full bg-white/5 border border-white/15 rounded-lg px-5 py-4 text-charcoal-100 placeholder:text-charcoal-400 font-sans text-sm focus:outline-none focus:border-gold-400/70 focus:bg-white/[0.07] transition-all duration-300;
+  }
+
+  .section-padding {
+    @apply py-24 sm:py-32;
+  }
+}
+
+.text-stroke-gold {
+  -webkit-text-stroke: 1px rgba(212, 160, 23, 0.5);
+  color: transparent;
+}
